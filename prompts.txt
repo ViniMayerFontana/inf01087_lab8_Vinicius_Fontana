@@ -1,0 +1,22 @@
+[Prompt 1 - Parte 2.1]
+Explique o que é recursão na computação.
+
+[Prompt 2 - Parte 2.2]
+Atue como um monitor da disciplina de Introdução à Ciência da Computação da UFRGS. Explique o conceito de recursão para um aluno calouro que está tendo seu primeiro contato com programação.
+
+Estruture a resposta no seguinte formato:
+1. Analogia do mundo real (máximo de 3 linhas);
+2. Definição técnica destacando os dois pilares obrigatórios (caso base e passo recursivo);
+3. Exemplo prático em Python (cálculo de fatorial) com rastreamento visual de ida e volta das chamadas;
+4. Principal armadilha para iniciantes.
+
+[Prompt 3 - Parte 3]
+Crie um pequeno programa que verifique se uma palavra ou frase é um palíndromo.
+
+[Prompt 4 - Parte 4]
+Reescreva o verificador de palíndromos em Python 3 atendendo aos seguintes requisitos:
+1. Restrição de implementação: Não utilize o atalho de inversão [::-1] nem a função reversed(). Implemente a verificação manualmente usando a técnica de dois ponteiros (início e fim) para demonstrar a lógica algorítmica;
+2. Normalização completa: Ignore espaços, pontuação e acentos (ex.: "ô" deve ser tratado como "o"), usando apenas bibliotecas padrão do Python (unicodedata);
+3. Tratamento de erros: Valide entradas vazias ou que não contenham nenhuma letra/número, exibindo uma mensagem amigável sem quebrar o programa;
+4. Documentação e nível de explicação: Adicione docstrings e comentários explicativos linha a linha voltados para estudantes de graduação;
+5. Exemplos de E/S: Ao final, apresente 3 casos de teste (um positivo complexo, um negativo e uma entrada inválida).
